@@ -10,7 +10,7 @@
 </div>
 
 ---
-📃 Find my resume [here](https://drive.google.com/file/d/1ALl_ZLqpBkqkIT68aisMssL9D261NviN/view?usp=sharing).<br>
+📃 Find my resume [here](https://drive.google.com/file/d/1A2vnGsdEd4sYEnkQsnWIBECsAQbcKJnm/view?usp=sharing).<br>
 🌐 Visit my portfolio website [here](https://aravinda-1402.github.io/).
 ---
 - 🎓  <b>Master of Computer Science graduate</b> from North Carolina State University, May 2025.
